@@ -4,5 +4,8 @@
             "id": "multipass@gilles.crettenand.info",
             "strict_min_version": "109.0"
         }
+    },
+    "background": {
+        "scripts": ["js/extension.js"]
     }
 }

@@ -2,5 +2,8 @@
     "developer": {
         "name": "Gilles Crettenand",
         "url": "http://gilles.crettenand.info"
+    },
+    "background": {
+        "service_worker": "js/extension.js"
     }
 }

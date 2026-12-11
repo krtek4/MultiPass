@@ -1,4 +1,7 @@
 {
     "author": "Gilles Crettenand <gilles@crettenand.info>",
-    "offline_enabled": true
+    "offline_enabled": true,
+    "background": {
+        "service_worker": "js/extension.js"
+    }
 }
