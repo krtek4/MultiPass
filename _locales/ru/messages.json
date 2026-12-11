@@ -1,0 +1,109 @@
+{
+    "extName": {
+        "message": "MultiPass для HTTP Basic аутентификации"
+    },
+    "extDescription": {
+        "message": "Автоматический вход с использованием Basic-аутентификации на основе регулярных выражений URL."
+    },
+
+    "credentials_section": {
+        "message": "Учётные данные"
+    },
+
+    "url_regexp": {
+        "message": "URL (регулярное выражение)"
+    },
+    "username": {
+        "message": "Имя пользователя"
+    },
+    "password": {
+        "message": "Пароль"
+    },
+    "priority": {
+        "message": "Приоритет"
+    },
+    "show_hide_password": {
+        "message": "Показать / Скрыть"
+    },
+    "remove_credential": {
+        "message": "Удалить"
+    },
+    "edit_credential": {
+        "message": "Изменить"
+    },
+    "add_credential": {
+        "message": "Добавить",
+        "description": "Button to add a credential"
+    },
+    "clear_credential": {
+        "message": "Очистить"
+    },
+
+    "clear_credentials_modal_title": {
+        "message": "Удалить все учётные данные"
+    },
+    "clear_credentials_modal_text": {
+        "message": "Вы уверены, что хотите удалить все учётные данные?"
+    },
+
+    "modal_cancel": {
+        "message": "Отмена"
+    },
+    "modal_yes": {
+        "message": "Да"
+    },
+
+    "test_section": {
+        "message": "Проверка регулярного выражения"
+    },
+    "tested_regex_label": {
+        "message": "Ваше регулярное выражение:"
+    },
+    "tested_urls": {
+        "message": "Проверяемые URL:"
+    },
+
+    "import_section": {
+        "message": "Импорт"
+    },
+    "import_description": {
+        "message": "Вы можете импортировать учётные данные в расширение. Формат файла должен быть следующим:"
+    },
+    "import_file": {
+        "message": "Файлы для импорта"
+    },
+    "import_json": {
+        "message": "JSON для импорта"
+    },
+    "import_what": {
+        "message": "Что будет импортировано?"
+    },
+    "import_nothing": {
+        "message": "-ничего-"
+    },
+    "import_submit": {
+        "message": "Импортировать"
+    },
+
+    "export_section": {
+        "message": "Экспорт"
+    },
+    "export_button": {
+        "message": "Скачать учётные данные в формате JSON."
+    },
+
+    "clear_section": {
+        "message": "Удаление всех учётных данных данных"
+    },
+    "clear_button": {
+        "message": "Удалить все учётные данные"
+    },
+
+    "open_option_page": {
+        "message": "Открыть страницу настроек."
+    },
+
+    "donate": {
+        "message": "Нравится расширение? Будем очень рады небольшому пожертвованию:"
+    }
+}
